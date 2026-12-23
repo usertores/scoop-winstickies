@@ -1,5 +1,5 @@
 {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "Native Windows 11 sticky notes with live Markdown, Window Shade, magnetic snapping, and contextual suggestions.",
     "homepage": "https://winstickies.pages.dev",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/usertores/WinStickies/releases/download/v1.0.1/WinStickies-v1.0.1-win-x64-portable.zip",
-            "hash": "fa37c3982381be28bb364d16a6032304c2825d0076420e558b20d34e3328a85a"
+            "url": "https://github.com/usertores/WinStickies/releases/download/v1.0.2/WinStickies-v1.0.2-win-x64-portable.zip",
+            "hash": "bbf08c40b88bee8b5bdc7b17cd0f1a555505cf93059390914b76b93c3d0d2c7b"
         }
     },
     "bin": "WinStickies.exe",
